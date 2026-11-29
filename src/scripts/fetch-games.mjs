@@ -40,8 +40,8 @@ function formatLastPlayed(timestamp) {
   const months = Math.floor(diff / (30.44 * 86400));
   const years = Math.floor(diff / (365.25 * 86400));
 
-  if (minutes < 1) return 'Ahora mismo';
-  if (minutes < 60) return `Hace ${minutes} min`;
+  if (minutes < 1) return 'Hoy';
+  if (minutes < 60) return 'Hoy';
   if (hours < 24) return 'Hoy';
   if (days === 1) return 'Ayer';
   if (days < 30) return `Hace ${days} días`;
